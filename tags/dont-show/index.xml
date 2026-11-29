@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Dont-Show on Jesses Tech Art Folio</title>
+		<link>http://localhost:1313/tags/dont-show/</link>
+		<description>Recent content in Dont-Show on Jesses Tech Art Folio</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 16 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/dont-show/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Sky Island Generator</title>
+				<link>http://localhost:1313/projects/houdini-sky-islands/</link>
+				<pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/houdini-sky-islands/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;sky_island_banner.png&#34; alt=&#34;sky island banner&#34; class=&#34;img-responsive&#34;&gt; &#xA;&lt;strong&gt;Tags:&lt;/strong&gt; Procedural Mesh&lt;br&gt;&#xA;&lt;strong&gt;Software:&lt;/strong&gt; Houdini, Unreal Engine&#xA;&lt;strong&gt;Project Total Time:&lt;/strong&gt; 2 weeks&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;the-problem&#34;&gt;The Problem&lt;/h1&gt; &#xD;&#xA;&lt;p&gt;When working on my latest seasonal shaders, I found it difficult to display how they worked without stress testing them on a variety of topology. Using Legend of Zelda; Tears of the Kingdom as my greatest inspiration, I took to making a sky island generator that can easily procedurally create a variety of islands quickly with seed values.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
